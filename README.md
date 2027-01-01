@@ -1,0 +1,2 @@
+# minigpt-local
+Local AI
